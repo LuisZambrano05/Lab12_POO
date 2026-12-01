@@ -1,5 +1,10 @@
 import biblioteca as b
 
+from biblioteca import Libro, Biblioteca
+def test_busqueda_inexistente():
+    b = Biblioteca()
+    assert b.buscar_por_titulo(X) is None
+
 if __name__ == "__main__":
     mi_biblioteca = b.Biblioteca()
     libro1 = b.Libro("La Biblia", "Apostoles", 1989)
