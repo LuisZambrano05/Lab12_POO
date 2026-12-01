@@ -8,7 +8,7 @@ class Articulo:
         self._stock = stock
 
     def vender(self, cantidad):
-        if cantidad > 0 and cantidad >= self._stock: 
+        if cantidad > 0 and cantidad = self._stock: 
             self._stock -= cantidad
             return True
         return False
